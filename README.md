@@ -1,1 +1,5 @@
-http://api.fyoudmoe.com
+{
+    "domain": [
+        "http://api.fyoudmoe.com"
+    ]
+}
