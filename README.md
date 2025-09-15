@@ -1,5 +1,1 @@
-{
-    "domain": [
-        "http://api.fyoudmoe.com"
-    ]
-}
+http://api.fyoudmoe.com
